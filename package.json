@@ -1,0 +1,35 @@
+{
+  "name": "stayinventory-backend",
+  "version": "1.0.0",
+  "description": "It is an inventory checking website",
+  "repository": {
+    "type": "git",
+    "url": "stayinventory-backend"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.3",
+    "nanoid": "^5.1.16",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "slugify": "^1.6.9"
+  },
+  "devDependencies": {
+    "fast-check": "^4.8.0",
+    "nodemon": "^3.1.14",
+    "vitest": "^4.1.9"
+  }
+}
